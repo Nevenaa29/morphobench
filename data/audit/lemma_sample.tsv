@@ -1,0 +1,301 @@
+id	word	classla_lemma	stanza_lemma	sentence	manual_lemma
+1	Kvalitetna	kvalitetan	kvalitetan	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	kvalitetan
+2	stolica	stolica	stolica	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	stolica
+3	svakako	svakako	svakako	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	svakako
+4	sprečiti	sprečiti	sprečiti	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	sprečiti
+5	mnoge	mnogi	mnogi	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	mnogi
+6	potencijalne	potencijalan	potencijalan	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	potencijalan
+7	bolesti	bolest	bolest	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	bolest
+8	vrata	vrata	vrata	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	vrata
+9	ruku	ruka	ruka	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	ruka
+10	nogu	noga	noga	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	noga
+11	dok	dok	dok	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	dok
+12	vas	vi	vi	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	vi
+13	kvalitetan	kvalitetan	kvalitetan	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	kvalitetan
+14	monitor	monitor	monitor	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	monitor
+15	sačuvati	sačuvati	sačuvati	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	sačuvati
+16	problema	problem	problem	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	problem
+17	vidom	vid	vida	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	vid
+18	preranog	preran	prerati	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	preran
+19	nošenja	nošenje	nošenje	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	nošenje
+20	naočara	naočare	naočar	Kvalitetna stolica će svakako sprečiti mnoge potencijalne bolesti vrata, ruku i nogu, dok će vas kvalitetan monitor sačuvati od problema sa vidom i preranog nošenja naočara.	naočare
+21	Odakle	odakle	odakle	Odakle kreće mržnja: Nikola Kojo kao Limun u filmu Parada	odakle
+22	kreće	kretati	kretati	Odakle kreće mržnja: Nikola Kojo kao Limun u filmu Parada	kretati
+23	mržnja	mržnja	mržnja	Odakle kreće mržnja: Nikola Kojo kao Limun u filmu Parada	mržnja
+24	Nikola	Nikola	Nikola	Odakle kreće mržnja: Nikola Kojo kao Limun u filmu Parada	Nikola
+25	Kojo	Kojo	Kojo	Odakle kreće mržnja: Nikola Kojo kao Limun u filmu Parada	Kojo
+26	kao	kao	kao	Odakle kreće mržnja: Nikola Kojo kao Limun u filmu Parada	kao
+27	Limun	limun	Limun	Odakle kreće mržnja: Nikola Kojo kao Limun u filmu Parada	Limun
+28	filmu	film	film	Odakle kreće mržnja: Nikola Kojo kao Limun u filmu Parada	film
+29	Parada	parada	parad	Odakle kreće mržnja: Nikola Kojo kao Limun u filmu Parada	Parada
+30	Preduslov	preduslov	preduslov	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	preduslov
+31	povećanje	povećanje	povećanje	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	povećanje
+32	zaposlenosti	zaposlenost	zaposlenost	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	zaposlenost
+33	povećanje	povećanje	povećanje	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	povećanje
+34	obima	obim	obim	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	obim
+35	aktivnosti	aktivnost	aktivnost	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	aktivnost
+36	dakle	dakle	dakle	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	dakle
+37	rast	rast	rast	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	rast
+38	zarada	zarada	zarada	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	zarada
+39	zaposlenih	zaposlen	zaposlen	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	zaposlen
+40	potrošnje	potrošnja	potrošnja	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	potrošnja
+41	prestanak	prestanak	prestanak	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	prestanak
+42	otpuštanja	otpuštanje	otpuštanje	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	otpuštanje
+43	sada	sada	sada	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	sada
+44	zaposlenih	zaposlen	zaposlen	Preduslov za povećanje zaposlenosti je povećanje obima aktivnosti (dakle, rast zarada zaposlenih - potrošnje) i prestanak otpuštanja do sada zaposlenih.	zaposlen
+45	Ostaje	ostajati	ostajati	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	ostajati
+46	nam	mi	mi	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	mi
+47	pregledamo	pregledati	pregledati	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	pregledati
+48	još	još	još	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	još
+49	opšti	opšti	opšti	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	opšti
+50	pravac	pravac	pravac	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	pravac
+51	načela	načelo	načelo	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	načelo
+52	ustava	ustav	ustav	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	ustav
+53	možemo	moći	moći	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	moći
+54	zaključiti	zaključiti	zaključiti	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	zaključiti
+55	kakve	kakav	kakav	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	kakav
+56	reforme	reforma	reforma	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	reforma
+57	možemo	moći	moći	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	moći
+58	očekivati	očekivati	očekivati	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	očekivati
+59	nove	nov	nov	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	nov
+60	vlade	vlada	vlada	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	vlada
+61	šta	što	šta	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	šta
+62	otuda	otuda	otud	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	otuda
+63	ističe	isticati	isticati	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	isticati
+64	srpski	srpski	srpski	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	srpski
+65	narod	narod	narod	Ostaje nam da pregledamo još opšti pravac i načela ustava da možemo zaključiti kakve reforme možemo očekivati od nove vlade i šta otuda ističe za srpski narod.	narod
+66	Talent	talenat	talent	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	talenat
+67	menadžment	menadžment	menadžment	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	menadžment
+68	kao	kao	kao	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	kao
+69	sistemski	sistemski	sistemski	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	sistemski
+70	pristup	pristup	pristup	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	pristup
+71	procene	procena	procena	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	procena
+72	planiranja	planiranje	planiranje	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	planiranje
+73	učenja	učenje	učenje	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	učenje
+74	nedovoljno	nedovoljno	nedovoljno	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	nedovoljno
+75	poznat	poznat	poznat	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	poznat
+76	Srbiji	Srbija	Srbija	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	Srbija
+77	ali	ali	ali	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	ali
+78	životna	životan	životan	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	životan
+79	poslovna	poslovan	poslovan	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	poslovan
+80	priča	priča	priča	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	priča
+81	Beograđanina	Beograđanin	Beograđanina	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	Beograđanin
+82	Tomasa	Tomas	Tomas	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	Tomas
+83	Jaukovića	Jauković	Jauković	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	Jauković
+84	očigledan	očigledan	očigledan	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	očigledan
+85	primer	primer	primer	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	primer
+86	izgradnje	izgradnja	izgradnja	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	izgradnja
+87	karijere	karijera	karijera	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	karijera
+88	tim	taj	taj	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	taj
+89	principima	princip	princip	Talent menadžment kao sistemski pristup procene, planiranja i učenja, nedovoljno je poznat u Srbiji, ali je životna i poslovna priča Beograđanina Tomasa Jaukovića očigledan primer izgradnje karijere na tim principima.	princip
+90	ova	ovaj	ovaj	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	ovaj
+91	funkcija	funkcija	funkcija	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	funkcija
+92	reći	reći	reći	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	reći
+93	vozačima	vozač	vozač	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	vozač
+94	skrenite	skrenuti	skreniti	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	skrenuti
+95	nakon	nakon	nakon	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	nakon
+96	ili	ili	ili	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	ili
+97	skrenite	skrenuti	skreniti	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	skrenuti
+98	lievo	lievo	lievo	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	levo
+99	nakon	nakon	nakon	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	nakon
+100	stuba	stub	stub	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	stub
+101	javne	javan	javan	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	javan
+102	rasvete	rasveta	rasvet	Npr., ova će funkcija reći vozačima skrenite nakon McDonalds-a ili skrenite lievo nakon stuba javne rasvete.	rasveta
+103	ovogodišnje	ovogodišnji	ovogodišnji	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	ovogodišnji
+104	izdanje	izdanje	izdanje	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	izdanje
+105	najavljeni	najaviti	najaviti	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	najaviti
+106	popusti	popust	popustiti	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	popust
+107	čak	čak	čak	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	čak
+108	odsto	odsto	odsto	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	odsto
+109	više	mnogo	mnogo	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	mnogo
+110	stotinu	stotina	stotina	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	stotina
+111	šoping	šoping	šoping	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	šoping
+112	molova	mol	mol	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	mol
+113	širom	širom	širom	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	širom
+114	Istanbula	Istanbul	Istanbul	Za ovogodišnje izdanje ISF-a najavljeni su popusti do čak 50 odsto u više od stotinu šoping molova širom Istanbula.	Istanbul
+115	jel	jel	jel	"Pa jel vama drzava Srbija "" tvorevina ""?"	je li
+116	vama	vi	vi	"Pa jel vama drzava Srbija "" tvorevina ""?"	vi
+117	drzava	drzava	drzav	"Pa jel vama drzava Srbija "" tvorevina ""?"	država
+118	Srbija	Srbija	Srbija	"Pa jel vama drzava Srbija "" tvorevina ""?"	Srbija
+119	tvorevina	tvorevina	tvorevina	"Pa jel vama drzava Srbija "" tvorevina ""?"	tvorevina
+120	Svemogućnost	svemogućnost	svemogućnost	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	svemogućnost
+121	apstraktan	apstraktan	apstraktan	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	apstraktan
+122	pojam	pojam	pojam	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	pojam
+123	stilu	stil	stil	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	stil
+124	beskonačnosti	beskonačnost	beskonačnost	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	beskonačnost
+125	koliko	koliko	koliko	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	koliko
+126	možemo	moći	moći	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	moći
+127	shvatiti	shvatiti	shvatiti	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	shvatiti
+128	jedno	jedan	jedan	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	jedan
+129	možemo	moći	moći	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	moći
+130	drugo	drugi	drugi	Svemogućnost je apstraktan pojam u stilu beskonačnosti i koliko možemo shvatiti jedno, možemo i drugo.	drugi
+131	Prema	prema	prema	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	prema
+132	podacima	podatak	podatak	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	podatak
+133	zavoda	zavod	zavod	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	zavod
+134	najveći	velik	velik	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	velik
+135	broj	broj	broj	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	broj
+136	dece	dete	deca	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	dete
+137	rađaju	rađati	rađati	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	rađati
+138	majke	majka	majka	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	majka
+139	starosti	starost	starost	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	starost
+140	godina	godina	godina	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	godina
+141	prosečna	prosečan	prosečan	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	prosečan
+142	starost	starost	starost	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	starost
+143	majke	majka	majka	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	majka
+144	godina	godina	godina	Prema podacima zavoda, najveći broj dece rađaju majke starosti od 25 do 29 godina te je prosečna starost majke 28,9 godina.	godina
+145	puteve	put	put	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	put
+146	koje	koji	koji	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	koji
+147	strane	stran	stran	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	stran
+148	kompanije	kompanija	kompanija	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	kompanija
+149	rade	raditi	raditi	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	raditi
+150	nisu	biti	biti	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	biti
+151	bolji	dobar	dobar	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	dobar
+152	kvalitetu	kvalitet	kvalitet	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	kvalitet
+153	odnosu	odnos	odnos	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	odnos
+154	one	onaj	onaj	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	onaj
+155	koji	koji	koji	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	koji
+156	rade	raditi	raditi	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	raditi
+157	domaći	domaći	domaći	Ni puteve koje te strane kompanije rade, nisu bolji po kvalitetu u odnosu na one koji rade domaći.	domaći
+158	put	put	put	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	put
+159	francuski	francuski	francuski	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	francuski
+160	grad	grad	grad	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	grad
+161	Siren	siriti	Siren	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	Siren
+162	danas	danas	danas	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	danas
+163	kreće	kretati	kretati	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	kretati
+164	devetoro	devetero	devetoro	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	devetoro
+165	kragujevačkih	kragujevački	kragujevački	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	kragujevački
+166	đaka	đak	đak	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	đak
+167	koji	koji	koji	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	koji
+168	ove	ovaj	ovaj	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	ovaj
+169	godine	godina	godina	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	godina
+170	ostvarili	ostvariti	ostvariti	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	ostvariti
+171	odličan	odličan	odličan	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	odličan
+172	uspeh	uspeh	uspeh	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	uspeh
+173	raspust	raspust	raspust	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	raspust
+174	otišli	otići	otići	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	otići
+175	peticom	petica	petica	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	petica
+176	francuskog	francuski	francuski	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	francuski
+177	jezika	jezik	jezik	Na put u francuski grad Siren danas kreće devetoro kragujevačkih đaka koji su ove godine ostvarili odličan uspeh i na raspust otišli sa peticom iz francuskog jezika.	jezik
+178	zašto	zašto	zašto	A zašto baš dinar i šta znači taj naziv?	zašto
+179	baš	baš	baš	A zašto baš dinar i šta znači taj naziv?	baš
+180	dinar	dinar	dinar	A zašto baš dinar i šta znači taj naziv?	dinar
+181	šta	što	šta	A zašto baš dinar i šta znači taj naziv?	šta
+182	znači	značiti	značiti	A zašto baš dinar i šta znači taj naziv?	značiti
+183	taj	taj	taj	A zašto baš dinar i šta znači taj naziv?	taj
+184	naziv	naziv	naziv	A zašto baš dinar i šta znači taj naziv?	naziv
+185	tome	taj	taj	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	taj
+186	pomogla	pomoći	pomoći	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	pomoći
+187	gradska	gradski	gradski	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	gradski
+188	opština	opština	opština	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	opština
+189	Pantelej	Pantelej	Pantelej	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	Pantelej
+190	čijem	čiji	čiji	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	čiji
+191	čelu	čelo	čelo	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	čelo
+192	predsednik	predsednik	predsednik	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	predsednik
+193	Slaviša	Slaviša	Slaviša	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	Slaviša
+194	Dinić	Dinić	Dinić	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	Dinić
+195	koji	koji	koji	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	koji
+196	mladom	mlad	mlad	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	mlad
+197	Igoru	Igor	Igor	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	Igor
+198	obezedio	obezediti	obezediti	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	obezediti
+199	deo	deo	deo	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	deo
+200	literature	literatura	literatura	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	literatura
+201	Brajevom	brajev	Brajev	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	Brajev
+202	pismu	pismo	pismo	U tome mu je pomogla gradska opština Pantelej, na čijem je čelu predsednik Slaviša Dinić, koji je mladom Igoru obezedio deo literature na Brajevom pismu.	pismo
+203	Čak	čak	čak	Čak 43 odsto kapaciteta tunela je u ovom trenutku neiskorišćeno.	čak
+204	odsto	odsto	odsto	Čak 43 odsto kapaciteta tunela je u ovom trenutku neiskorišćeno.	odsto
+205	kapaciteta	kapacitet	kapacitet	Čak 43 odsto kapaciteta tunela je u ovom trenutku neiskorišćeno.	kapacitet
+206	tunela	tunel	tunel	Čak 43 odsto kapaciteta tunela je u ovom trenutku neiskorišćeno.	tunel
+207	ovom	ovaj	ovaj	Čak 43 odsto kapaciteta tunela je u ovom trenutku neiskorišćeno.	ovaj
+208	trenutku	trenutak	trenutak	Čak 43 odsto kapaciteta tunela je u ovom trenutku neiskorišćeno.	trenutak
+209	neiskorišćeno	neiskorišćen	neiskorišćen	Čak 43 odsto kapaciteta tunela je u ovom trenutku neiskorišćeno.	neiskorišćen
+210	Pošto	pošto	pošto	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	pošto
+211	prošle	prošli	prošli	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	prošli
+212	godine	godina	godina	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	godina
+213	prodaja	prodaja	prodaja	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	prodaja
+214	automobila	automobil	automobil	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	automobil
+215	Kini	Kina	Kini	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	Kina
+216	porasla	porasti	porasti	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	porasti
+217	više	mnogo	mnogo	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	mnogo
+218	odsto	odsto	odsto	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	odsto
+219	ove	ovaj	ovaj	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	ovaj
+220	godine	godina	godina	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	godina
+221	očekuje	očekivati	očekivati	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	očekivati
+222	umereniji	umeren	umeren	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	umeren
+223	rast	rast	rast	Pošto je prošle godine prodaja automobila u Kini porasla za više od 30 odsto ove godine se očekuje umereniji rast.	rast
+224	najavi	najava	naj	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	najava
+225	pričaju	pričati	pričati	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	pričati
+226	Tito	Tito	Tito	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	Tito
+227	gotovo	gotovo	gotovo	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	gotovo
+228	nikada	nikada	nikada	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	nikada
+229	nije	biti	biti	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	biti
+230	slikao	slikati	slići	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	slikati
+231	portrete	portret	portreta	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	portret
+232	šta	što	šta	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	šta
+233	znam	znati	znati	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	znati
+234	evo	evo	evo	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	evo
+235	nabasah	nabasati	nabasati	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	nabasati
+236	ove	ovaj	ovaj	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	ovaj
+237	dve	dva	dva	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	dva
+238	fotografije	fotografija	fotografija	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	fotografija
+239	ovo	ovaj	ovaj	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	ovaj
+240	valjda	valjda	valjda	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	valjda
+241	portreti	portret	portret	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	portret
+242	ili	ili	ili	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	ili
+243	grešim	grešiti	grešiti	U najavi pričaju da Tito, gotovo nikada nije slikao portrete šta znam, evo ja nabasah na ove dve fotografije ovo su valjda portreti ili grešim.	grešiti
+244	procesu	proces	proces	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	proces
+245	topljenja	topljenje	topljenje	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	topljenje
+246	zlatnog	zlatan	zlatan	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	zlatan
+247	loma	lom	lom	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	lom
+248	često	često	često	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	često
+249	koriste	koristiti	koristiti	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	koristiti
+250	ili	ili	ili	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	ili
+251	topitelji	topitelj	topitelj	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	topitelj
+252	dezoksidatori	dezoksidator	dezoksidator	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	dezoksidator
+253	ili	ili	ili	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	ili
+254	degazatori	degazator	degazator	U procesu topljenja zlatnog loma često se koriste zaštitno-rafinirajući ili zaštitno-oksidno-rafinirajući topitelji, dezoksidatori ili degazatori.	degazator
+255	sreću	sreća	sreća	Na sreću nije ostavio teške posledice.	sreća
+256	nije	biti	biti	Na sreću nije ostavio teške posledice.	biti
+257	ostavio	ostaviti	ostaviti	Na sreću nije ostavio teške posledice.	ostaviti
+258	teške	težak	težak	Na sreću nije ostavio teške posledice.	težak
+259	posledice	posledica	posledica	Na sreću nije ostavio teške posledice.	posledica
+260	Obavezno	obavezno	obavezno	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	obavezno
+261	kupite	kupiti	kupiti	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	kupiti
+262	lance	lanac	lanac	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	lanac
+263	mogu	moći	moći	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	moći
+264	nabavati	nabavati	nabavati	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	nabavati
+265	već	već	već	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	već
+266	dinara	dinar	dinar	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	dinar
+267	Mol	MOL	mol	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	MOL
+268	benzinske	benzinski	benzinski	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	benzinski
+269	stanice	stanica	stanica	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	stanica
+270	jer	jer	jer	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	jer
+271	zimski	zimski	zimski	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	zimski
+272	pneumatici	pneumatik	pneumatika	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	pneumatik
+273	nisu	biti	biti	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	biti
+274	svemoćni	svemoćan	svemoćan	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	svemoćan
+275	kada	kada	kada	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	kada
+276	putevi	put	put	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	put
+277	nisu	biti	biti	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	biti
+278	očišćeni	očistiti	očišten	Obavezno kupite i lance, mogu se nabavati već od 1,600 dinara (Mol benzinske stanice), jer ni zimski pneumatici nisu svemoćni kada putevi nisu očišćeni,	očistiti
+279	programu	program	program	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	program
+280	učestvovati	učestvovati	učestvovati	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	učestvovati
+281	naši	naš	naš	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	naš
+282	istaknuti	istaknut	istaknut	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	istaknut
+283	pisci	pisac	pisac	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	pisac
+284	ilustratori	ilustrator	ilustrator	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	ilustrator
+285	glumci	glumac	glumac	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	glumac
+286	Vojislav	Vojislav	Vojislav	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Vojislav
+287	Brajović	Brajović	Brajović	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Brajović
+288	Ljubivoje	Ljubivoje	Ljubivoja	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Ljubivoje
+289	Ršumović	Ršumović	Ršumović	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Ršumović
+290	Ivan	Ivan	Ivan	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Ivan
+291	Jevtović	Jevtović	Jevtović	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Jevtović
+292	Aleksandar	Aleksandar	Aleksandar	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Aleksandar
+293	Bugarin	Bugarin	Bugarin	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Bugarin
+294	Uroš	Uroš	Uroš	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Uroš
+295	Petrović	Petrović	Petrović	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Petrović
+296	Dimitrije	Dimitrije	Dimitrija	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Dimitrije
+297	Golemović	Golemović	Golemović	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Golemović
+298	Marija	Marija	Marija	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Marija
+299	Bišof	Bišof	Bišof	U programu će učestvovati i naši istaknuti pisci, ilustratori i glumci: Vojislav Brajović, Ljubivoje Ršumović, Ivan Jevtović, Aleksandar Bugarin, Uroš Petrović, Dimitrije Golemović i Marija Bišof.	Bišof
+300	Tri	tri	tri	Tri godine kasnije, obećanih 1000 evra je i dalje nedosanjani san novopečenih akcionara, a većina onih koji su dobili akcije...	tri

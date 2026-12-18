@@ -1,0 +1,23 @@
+# Web API i baza
+fastapi>=0.110
+uvicorn[standard]>=0.29
+sqlalchemy>=2.0
+
+# NLP modeli
+PyStemmer>=2.2.0
+classla>=1.5.0
+stanza>=1.10.0
+numpy>=1.24
+# CLASSLA model se preuzima posebno (jednom): python -c "import classla; classla.download('sr')"
+# Stanza model (~330 MB) takodje: python -c "import stanza; stanza.download('sr', processors='tokenize,pos,lemma')"
+
+# Merenje resursa i load testovi
+psutil>=5.9
+locust>=2.27
+
+# Testovi
+pytest>=8.0
+httpx>=0.27
+
+# Celery/Redis se ne koriste: red poslova je pool niti (tracking/executor.py), vidi README.
+# Tačne verzije sa kojima je sve testirano: requirements.lock.txt

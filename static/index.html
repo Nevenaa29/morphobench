@@ -1,0 +1,95 @@
+<!doctype html>
+<!-- Ovaj fajl je glavna stranica dashboard-a. Ima tabove za eksperimente, detalje, poređenje, load testove i modele. -->
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morphobench</title>
+  <link rel="icon" type="image/svg+xml" href="/static/img/logo.svg">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" title="Stemovanje naspram lematizacije za srpski jezik">
+      <img class="brand-logo" src="/static/img/logo.svg" alt="">
+      <span class="brand-name">morphobench</span>
+    </div>
+    <nav class="tabs" id="tabs" role="tablist">
+      <button class="tab active" data-tab="experiments" role="tab">Eksperimenti</button>
+      <button class="tab" data-tab="detail" role="tab" id="tab-detail" hidden>Detalji</button>
+      <button class="tab" data-tab="compare" role="tab">Poređenje</button>
+      <button class="tab" data-tab="loadtests" role="tab">Load testovi</button>
+      <button class="tab" data-tab="models" role="tab">Modeli</button>
+    </nav>
+    <div class="health" id="health" title="Stanje servera"><span class="dot"></span><span id="health-text">…</span></div>
+  </header>
+
+  <main>
+    <section id="view-experiments" class="view active">
+      <div class="panel">
+        <h2>Novi eksperiment</h2>
+        <form id="new-form" class="new-form">
+          <label>Model
+            <select id="new-model" required></select>
+          </label>
+          <label>Dataset
+            <select id="new-dataset" required></select>
+          </label>
+          <label class="grow">Naziv (opciono)
+            <input id="new-name" type="text" placeholder="npr. CLASSLA na sample_sr">
+          </label>
+          <button type="submit" class="primary">Pokreni</button>
+        </form>
+        <p class="hint" id="new-hint"></p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Eksperimenti</h2>
+          <div class="panel-actions">
+            <span class="hint" id="selection-hint">Označi dva ili više za poređenje.</span>
+            <button id="compare-btn" class="primary" disabled>Uporedi</button>
+          </div>
+        </div>
+        <div class="exp-filters" id="exp-filters"></div>
+        <div class="table-scroll">
+          <table id="exp-table">
+            <thead>
+              <tr>
+                <th class="check"></th><th>Naziv</th><th>Model</th><th>Dataset</th><th>Status</th>
+                <th class="num">Tačnost</th><th class="num">Tokena/s</th><th class="num">Tokena</th><th class="num">Trajanje</th><th></th>
+              </tr>
+            </thead>
+            <tbody id="exp-body"></tbody>
+          </table>
+        </div>
+        <p class="empty" id="exp-empty" hidden>Još nema eksperimenata. Pokreni prvi iznad.</p>
+        <p class="empty" id="exp-none" hidden>Nijedan eksperiment ne odgovara izabranom filteru.</p>
+      </div>
+    </section>
+
+    <section id="view-detail" class="view">
+      <div id="detail-root"></div>
+    </section>
+
+    <section id="view-compare" class="view">
+      <div id="compare-root"></div>
+    </section>
+
+    <section id="view-loadtests" class="view">
+      <div id="loadtests-root"></div>
+    </section>
+
+    <section id="view-models" class="view">
+      <div id="models-root"></div>
+    </section>
+  </main>
+
+  <button id="to-top" class="to-top" type="button" title="Nazad na vrh" aria-label="Nazad na vrh" hidden>
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="/static/js/vendor/chart.umd.js"></script>
+  <script src="/static/js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Ovo je kratak tekst bez gold standarda, korišćen samo da se proveri da eksperiment radi i kada nema anotiranih podataka za poređenje.

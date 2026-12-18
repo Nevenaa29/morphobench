@@ -1,0 +1,396 @@
+/* Ovaj fajl sadrži stilove dashboard-a: boje, raspored, forme, tabele i kartice.
+   Tema je tamna (ljubičasto-plava pozadina, krem akcenat); sjaj imaju samo paneli, polja za unos i neka dugmad. */
+
+:root {
+  --bg: #17113b;              /* pozadina stranice */
+  --bg-deep: #110c2c;         /* gornja traka */
+  --ink: #ffffff;             /* glavni tekst */
+  --ink-soft: #c4c0de;        /* propratni tekst */
+  --field: #ffffff;           /* pozadina polja za unos i padajućih lista */
+  --ink-faint: #8f8ab3;       /* slabiji tekst, napomene */
+  --line: rgba(255, 255, 255, 0.14);
+  --line-soft: rgba(255, 255, 255, 0.08);
+  --row-line: #261f4b;        /* linije između redova tabele */
+  --cream: #f7fdc6;           /* krem akcenat (oko 10% stranice: logo, aktivni tab, dugmad, vrednosti na karticama) */
+  --accent: #f7fdc6;
+  --accent-soft: rgba(255, 255, 255, 0.08);
+  --btn: #3b45e0;             /* plava boja dugmadi */
+  --btn-text-hover: #17113b;  /* teget tekst na krem dugmetu (hover) */
+  --ok: #4a8a42;
+  --ok-soft: rgba(74, 138, 66, 0.2);
+  --run: #3b45e0;
+  --run-soft: rgba(59, 69, 224, 0.2);
+  --bad: #c2414b;
+  --bad-soft: rgba(194, 65, 75, 0.18);
+  --wait: #5a5486;
+  --wait-soft: rgba(90, 84, 134, 0.3);
+  /* zaobljenje ivica po veličini elementa: veliki paneli, kartice, kontrole (dugmad, polja), male oznake */
+  /* tri veličine slova: naslov, podnaslov, tekst */
+  --fs-title: 18px;
+  --fs-sub: 14px;
+  --fs-text: 12px;
+  --control-h: 40px;          /* ista visina za sva polja i dugmad */
+  --r-lg: 18px;
+  --r-md: 12px;
+  --r-sm: 6px;
+  --r-xs: 4px;
+  --glow: 0 0 26px rgba(255, 255, 255, 0.08);
+  --font: "Kumbh Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --mono: "Cascadia Mono", "SF Mono", Consolas, "Liberation Mono", monospace;
+}
+
+* { box-sizing: border-box; }
+
+/* sakriva traku za skrolovanje, stranica se i dalje skroluje */
+html { scrollbar-width: none; }
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font: var(--fs-text)/1.5 var(--font);
+}
+
+h1, h2, h3 { margin: 0; font-weight: 800; line-height: 1.25; }
+h2 { font-size: var(--fs-title); text-transform: uppercase; letter-spacing: -0.01em; color: var(--ink); }
+h3 { font-size: var(--fs-sub); color: var(--ink-soft); }
+p { margin: 0; }
+a { color: var(--cream); text-decoration: none; }
+a:hover { color: #ffffff; }
+code, .mono { font-family: var(--mono); font-size: var(--fs-text); }
+
+button, select, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--cream); outline-offset: 2px; }
+
+/* gornja traka sa logom i tabovima */
+.topbar {
+  display: flex;
+  align-items: stretch;
+  padding: 0 40px;
+  height: 80px;
+  background: var(--bg-deep);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.brand { display: flex; align-items: flex-end; gap: 6px; padding: 10px 0; flex: 1; text-decoration: none; }
+.brand-logo { height: 58px; width: auto; }
+.brand-name { font-size: var(--fs-title); font-weight: 800; color: var(--cream); line-height: 1; padding-bottom: 2px; }
+
+.tabs { display: flex; gap: 8px; align-items: center; }
+.tab {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  height: auto;
+  padding: 0 14px;
+  box-shadow: none;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+  cursor: pointer;
+  font-weight: 500;
+  font-size: var(--fs-sub);
+  transition: color 0.15s;
+}
+.tab:hover:not(:disabled) { background: none; box-shadow: none; color: var(--cream); }
+.tab.active { color: var(--cream); }
+
+.health { flex: 1; display: flex; align-items: center; justify-content: flex-end; }
+.health .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--ink-faint); }
+.health.up .dot { background: var(--ok); }
+.health.down .dot { background: var(--bad); }
+.health #health-text { display: none; }
+
+main { max-width: 1500px; margin: 0 auto; padding: 32px 20px 60px; }
+.view { display: none; }
+.view.active { display: block; }
+
+/* paneli: bez posebne pozadine, samo okvir sa blagim sjajem */
+.panel {
+  background: transparent;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-lg);
+  box-shadow: var(--glow);
+  padding: 26px 22px;
+  margin-bottom: 26px;
+}
+.panel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 18px; flex-wrap: wrap; }
+.panel-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 14px; }
+.hint { color: var(--ink-soft); font-size: var(--fs-text); }
+.empty { color: var(--ink-faint); padding: 18px 0 4px; }
+
+.new-form { display: flex; gap: 22px; align-items: flex-end; flex-wrap: wrap; margin-top: 22px; }
+.new-form label { display: flex; flex-direction: column; gap: 8px; font-size: var(--fs-sub); font-weight: 700; color: var(--ink); }
+.new-form label.grow { flex: 1; min-width: 220px; }
+.new-form + .hint { margin-top: 12px; }
+
+/* polja za unos: bela, sa blagim sjajem */
+select, input[type="text"] {
+  height: var(--control-h);
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: var(--field);
+  color: #17113b;
+  min-width: 150px;
+  font-size: var(--fs-text);
+  box-shadow: 0 0 14px rgba(255, 255, 255, 0.28);
+  transition: box-shadow 0.15s;
+}
+select {
+  appearance: none;
+  padding-right: 28px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2317113b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  cursor: pointer;
+}
+input[type="text"]::placeholder { color: #7a7596; opacity: 1; }
+select:hover, input[type="text"]:hover, select:focus, input[type="text"]:focus { box-shadow: 0 0 18px rgba(255, 255, 255, 0.5); outline: none; }
+select option { background: var(--field); color: #17113b; }
+select option:hover, select option:focus, select option:checked { background: #17113b; color: #ffffff; }
+
+/* otvorena lista opcija: bela, zaobljena; opcija na koju pređeš mišem ima istu boju kao izabrana */
+@supports (appearance: base-select) {
+  select, select::picker(select) { appearance: base-select; }
+  select { align-items: center; line-height: 1; }
+  select::picker-icon { display: none; }
+  select::picker(select) {
+    background: var(--field);
+    border: 0;
+    border-radius: var(--r-sm);
+    padding: 0;
+    margin-top: 2px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  }
+  select option { padding: 10px 14px; font-size: var(--fs-text); cursor: pointer; transition: none; }
+  select option::checkmark { display: none; }
+}
+
+/* dugmići: u mirovanju tamni (teget) sa krem slovima i sjajem, na hover krem sa žutim tekstom */
+button {
+  height: var(--control-h);
+  padding: 0 22px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: var(--r-sm);
+  background: var(--bg);
+  color: var(--cream);
+  cursor: pointer;
+  font-weight: 800;
+  font-size: var(--fs-text);
+  text-transform: uppercase;
+  box-shadow: 0 0 8px rgba(91, 100, 255, 0.35);
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+button:hover:not(:disabled) { background: var(--cream); color: var(--btn-text-hover); border-color: var(--cream); box-shadow: 0 0 8px rgba(91, 100, 255, 0.4); }
+/* neaktivno dugme izgleda isto kao dugme u mirovanju */
+button:disabled { cursor: not-allowed; }
+
+/* tekstualna dugmad u tabeli (Detalji, Ponovi, Obriši) */
+button.link {
+  display: inline-flex;
+  align-items: center;
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: var(--fs-text);
+  text-transform: none;
+  box-shadow: none;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.3);
+}
+button.link:hover:not(:disabled) { background: none; color: var(--cream); text-decoration: underline; box-shadow: none; text-shadow: 0 0 6px rgba(255, 255, 255, 0.4); }
+button.link.danger {
+  padding: 4px 11px;
+  border: 1px solid rgba(255, 90, 102, 0.65);
+  border-radius: var(--r-sm);
+  background: rgba(194, 65, 75, 0.18);
+  color: #ff8a93;
+  text-shadow: none;
+  box-shadow: 0 0 8px rgba(255, 90, 102, 0.3);
+}
+button.link.danger:hover:not(:disabled) { background: rgba(194, 65, 75, 0.85); color: #ffffff; text-decoration: none; box-shadow: 0 0 8px rgba(255, 90, 102, 0.5); }
+
+/* segmentirana dugmad (kategorije, izbor metrike) */
+button.seg { box-shadow: 0 0 8px rgba(255, 255, 255, 0.1); height: var(--control-h); min-width: 140px; padding: 0 8px; font-size: var(--fs-text); background: transparent; border-color: var(--line); color: var(--ink); font-weight: 700; text-transform: none; }
+button.seg:hover:not(:disabled) { background: #ffffff; color: var(--bg); border-color: #ffffff; box-shadow: 0 0 8px rgba(255, 255, 255, 0.3); }
+button.seg.on { background: #ffffff; border-color: #ffffff; color: var(--bg); box-shadow: 0 0 8px rgba(255, 255, 255, 0.3); }
+button.seg.on:hover:not(:disabled) { background: #ffffff; color: var(--bg); }
+
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; }
+th, td { vertical-align: middle; text-align: left; padding: 14px 6px; border-bottom: 1px solid var(--row-line); white-space: nowrap; font-size: var(--fs-text); }
+th { font-size: var(--fs-sub); color: var(--ink); font-weight: 800; border-bottom: 0; padding: 16px 6px 12px; }
+td.num, th.num { font-variant-numeric: tabular-nums; }
+th.check, td.check { width: 30px; padding-right: 0; }
+tbody tr:hover td { background: rgba(255, 255, 255, 0.04); }
+tr.clickable { cursor: pointer; }
+td.wrap { white-space: normal; }
+td .actions { display: flex; gap: 12px; justify-content: flex-end; align-items: center; }
+
+/* kvadratić za izbor: providan sa krem okvirom, kad je izabran postaje krem sa kvačicom */
+input[type="checkbox"] {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: var(--r-xs);
+  background: transparent;
+  cursor: pointer;
+  display: block;
+}
+input[type="checkbox"]:checked {
+  background: var(--cream) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='8' viewBox='0 0 10 8'%3E%3Cpath d='M1 4l3 3 5-6' fill='none' stroke='%2317113b' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center no-repeat;
+  border-color: var(--cream);
+}
+
+.model-tag { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; }
+/* krug u boji modela (boja se zadaje preko color, pa sjaj koristi istu boju) */
+.model-tag i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; background: currentColor; box-shadow: 0 0 9px 1px currentColor; }
+
+/* statusi: providni, sa tankim obrubom i blagim sjajem */
+.pill { display: inline-block; padding: 3px 14px; border-radius: 12px; font-size: var(--fs-text); font-weight: 800; border: 1px solid transparent; }
+.pill.pending { background: rgba(90, 84, 134, 0.25); color: #b3aed2; border-color: rgba(179, 174, 210, 0.45); box-shadow: 0 0 8px rgba(179, 174, 210, 0.2); }
+.pill.running { background: rgba(59, 69, 224, 0.22); color: #aab3ff; border-color: rgba(110, 120, 245, 0.7); box-shadow: 0 0 8px rgba(110, 120, 245, 0.35); }
+.pill.completed { background: rgba(74, 138, 66, 0.2); color: #8fe07f; border-color: rgba(111, 201, 98, 0.6); box-shadow: 0 0 8px rgba(111, 201, 98, 0.3); }
+.pill.failed { background: rgba(194, 65, 75, 0.18); color: #ff8a93; border-color: rgba(255, 90, 102, 0.65); box-shadow: 0 0 8px rgba(255, 90, 102, 0.3); }
+.progress { display: inline-block; vertical-align: middle; width: 70px; height: 6px; background: var(--row-line); border-radius: 3px; overflow: hidden; margin-left: 8px; }
+.progress > span { display: block; height: 100%; background: var(--btn); }
+
+.detail-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; margin-bottom: 36px; flex-wrap: wrap; }
+.detail-head h1 { font-size: var(--fs-title); color: var(--cream); }
+.detail-meta { color: var(--ink-soft); font-size: var(--fs-text); margin-top: 14px; display: flex; gap: 8px 28px; flex-wrap: wrap; align-items: center; }
+.back { margin-bottom: 28px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.card { background: transparent; border: 1px solid var(--line-soft); border-radius: var(--r-md); padding: 14px 16px; }
+.card .label { font-size: var(--fs-text); color: var(--ink-soft); font-weight: 700; }
+.card .value { font-size: var(--fs-title); font-weight: 800; margin-top: 3px; font-variant-numeric: tabular-nums; color: var(--cream); }
+.card .value small { font-size: var(--fs-text); font-weight: 500; color: var(--ink-soft); margin-left: 3px; }
+.card .sub { font-size: var(--fs-text); color: var(--ink-faint); margin-top: 1px; }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.grid-2 > * { min-width: 0; }
+.chart-box { position: relative; height: 440px; }
+.chart-box.tall { height: 560px; }
+.chart-note { margin-top: 8px; font-size: var(--fs-text); color: var(--ink-faint); }
+
+.error-block { margin-top: 4px; }
+.cat-list { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.cat-list li { display: grid; grid-template-columns: 210px 1fr 32px; align-items: center; gap: 10px; font-size: var(--fs-text); }
+.cat-bar { height: 8px; background: var(--row-line); border-radius: var(--r-xs); overflow: hidden; }
+.cat-bar > span { display: block; height: 100%; background: var(--bad); }
+.suffixes { margin-top: 14px; font-size: var(--fs-text); color: var(--ink-soft); }
+.suffixes code { background: var(--row-line); padding: 1px 6px; border-radius: var(--r-xs); margin-right: 4px; color: #ffffff; }
+.search { margin: 14px 0 8px; }
+.search input { width: 260px; }
+.tag { display: inline-block; padding: 1px 8px; border-radius: var(--r-xs); background: var(--row-line); font-size: var(--fs-text); color: var(--ink-soft); }
+
+details { margin-top: 6px; }
+summary { cursor: pointer; color: #ffffff; font-weight: 500; }
+pre { background: #0f0a2a; border: 1px solid var(--row-line); color: #e6e3f7; padding: 14px 16px; border-radius: var(--r-md); overflow: auto; max-height: 340px; font: var(--fs-text)/1.5 var(--mono); }
+
+.banner { border-radius: var(--r-md); padding: 10px 14px; margin-bottom: 16px; font-size: var(--fs-text); }
+/* poruka unutar panela: razmak od teksta iznad */
+.panel .banner { margin-top: 18px; }
+.banner.bad { background: var(--bad-soft); color: #ff9aa3; }
+.banner.info { background: var(--accent-soft); color: #ffffff; }
+.banner.good { background: var(--ok-soft); color: #9fe093; }
+
+.seg-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+
+.exp-filters { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
+
+/* red sa nazivom grupe: providna bela traka sa belim tekstom (blaži kontrast) */
+tr.group-row td { background: rgba(255, 255, 255, 0.1); color: #ffffff; font-weight: 800; font-size: var(--fs-sub); padding: 9px 14px; border-bottom: 0; border-radius: var(--r-sm); }
+tbody tr.group-row:hover td { background: rgba(255, 255, 255, 0.1); }
+tr.group-row + tr td { padding-top: 16px; }
+
+/* red sa filterima ispod zaglavlja tabele */
+tr[hidden] { display: none; }
+tr.filter-row th { padding: 0 14px 12px 6px; font-weight: 500; vertical-align: bottom; text-align: left; }
+.filter-row select, .filter-row input[type="text"] { height: 32px; min-width: 0; width: 100%; font-size: var(--fs-text); box-shadow: none; }
+.filter-row input[type="range"] { width: 100%; min-width: 70px; accent-color: var(--cream); display: block; margin: 4px 0 0; padding: 0; height: 18px; background: none; box-shadow: none; }
+.filter-val { display: block; font-size: var(--fs-text); font-weight: 500; color: var(--ink-soft); text-align: left; }
+
+/* izbor fajla: belo polje kao ostala polja, sa dugmetom "Izaberi fajl" unutra; pravi input je providan preko celog polja */
+.file-picker { position: relative; display: flex; align-items: center; gap: 14px; height: var(--control-h); min-width: 300px; padding-right: 14px; background: var(--field); border-radius: var(--r-sm); box-shadow: 0 0 14px rgba(255, 255, 255, 0.28); overflow: hidden; color: var(--bg); font-weight: 400; transition: box-shadow 0.15s; }
+.file-picker:hover { box-shadow: 0 0 18px rgba(255, 255, 255, 0.5); }
+.file-btn { align-self: stretch; display: flex; align-items: center; padding: 0 22px; background: var(--bg); color: var(--cream); font-size: var(--fs-text); font-weight: 800; text-transform: uppercase; transition: background 0.15s, color 0.15s; }
+.file-picker:hover .file-btn { background: var(--cream); color: var(--bg); }
+.file-name { font-size: var(--fs-text); font-weight: 700; color: var(--bg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.file-picker input[type="file"] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 0; }
+button[hidden] { display: none; }
+
+/* dugme koje vraća na vrh stranice, pojavljuje se tek kad se stranica dovoljno skroluje */
+.to-top { position: fixed; right: 28px; bottom: 28px; z-index: 20; width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; border-radius: 50%; box-shadow: 0 0 12px rgba(91, 100, 255, 0.5); }
+.to-top[hidden] { display: none; }
+
+/* ===== responzivni prikaz ===== */
+
+/* manji laptopovi i tableti u uspravnom položaju */
+@media (max-width: 1100px) {
+  .topbar { padding: 0 24px; }
+  .tab { padding: 0 10px; }
+  .panel-actions { align-items: flex-start; }
+}
+
+/* tableti: grafici jedan ispod drugog, gornja traka u dva reda */
+@media (max-width: 900px) {
+  .grid-2 { grid-template-columns: 1fr; gap: 0; }
+  .topbar { flex-wrap: wrap; height: auto; padding: 0 20px; position: static; }
+  .brand { padding: 10px 0; }
+  .brand-logo { height: 48px; }
+  .health { flex: 0 0 auto; margin-left: auto; align-items: center; }
+  .tabs { order: 3; flex: 0 0 100%; overflow-x: auto; gap: 4px; padding: 0 0 12px; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab { white-space: nowrap; padding: 6px 12px; }
+  .brand { flex: 1; }
+  main { padding: 24px 16px 48px; }
+  .chart-box { height: 380px; }
+  .chart-box.tall { height: 460px; }
+}
+
+/* telefoni */
+@media (max-width: 640px) {
+  :root { --fs-title: 16px; }
+  .topbar { padding: 0 14px; }
+  .brand-logo { height: 40px; }
+  main { padding: 16px 10px 40px; }
+  .panel { padding: 18px 14px; border-radius: var(--r-md); margin-bottom: 18px; }
+  .panel-head { flex-direction: column; align-items: stretch; gap: 12px; }
+  .panel-actions { align-items: stretch; }
+  .panel-actions button { width: 100%; }
+  .new-form { flex-direction: column; align-items: stretch; gap: 14px; }
+  .new-form label.grow { min-width: 0; }
+  .new-form select, .new-form input[type="text"], .new-form button { width: 100%; }
+  select, input[type="text"] { min-width: 0; }
+  .seg-row { display: grid; grid-template-columns: 1fr 1fr; }
+  button.seg { min-width: 0; }
+  .exp-filters { align-items: stretch; }
+  .detail-head { flex-direction: column; gap: 12px; }
+  .cards { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .card { padding: 12px; }
+  .cat-list li { grid-template-columns: 1fr 70px 28px; gap: 8px; }
+  .search input { width: 100%; }
+  .file-picker { min-width: 0; width: 100%; }
+  th, td { padding: 12px 8px 12px 4px; }
+  tr.filter-row th { min-width: 120px; }
+  .chart-box { height: 320px; }
+  .chart-box.tall { height: 400px; }
+  .to-top { right: 16px; bottom: 16px; }
+  pre { max-height: 260px; }
+}
+
+/* vrlo uski ekrani */
+@media (max-width: 380px) {
+  .cards { grid-template-columns: 1fr; }
+  .seg-row { grid-template-columns: 1fr; }
+}

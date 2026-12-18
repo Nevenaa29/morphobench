@@ -1,0 +1,52 @@
+{
+  "_note": "Placeholder gold standard (40 words, hand-annotated) for the 'sample_sr' dataset, used to verify the accuracy-scoring mechanism (poglavlje 12) end to end. This is NOT the mentor's real 4,671-word/599-sentence gold standard referenced in poglavlje 1.4 and 5.5 of the thesis -- that one is still pending. Only N/V/A/P categories are annotated, matching the thesis's stated scope; ADP/CCONJ/PUNCT/ADV/most DET tokens are intentionally left out of scoring. Lemmas were cross-checked against a real classla run over the same text (see session log) and hand-corrected in the one case where classla itself lemmatized incorrectly ('rastao' -> 'rastati' instead of 'rasti', a homonymy error with the reflexive verb 'rastati se').",
+  "entries": [
+    {"word": "Kuća", "pos": "N", "gold_stem": "kuć", "gold_lemma": "kuća", "sentence_id": 1},
+    {"word": "je", "pos": "V", "gold_stem": "je", "gold_lemma": "biti", "sentence_id": 1},
+    {"word": "bila", "pos": "V", "gold_stem": "bi", "gold_lemma": "biti", "sentence_id": 1},
+    {"word": "velika", "pos": "A", "gold_stem": "velik", "gold_lemma": "velik", "sentence_id": 1},
+    {"word": "stara", "pos": "A", "gold_stem": "star", "gold_lemma": "star", "sentence_id": 1},
+
+    {"word": "Nalazila", "pos": "V", "gold_stem": "nalaz", "gold_lemma": "nalaziti", "sentence_id": 2},
+    {"word": "se", "pos": "P", "gold_stem": "se", "gold_lemma": "sebe", "sentence_id": 2},
+    {"word": "kraju", "pos": "N", "gold_stem": "kraj", "gold_lemma": "kraj", "sentence_id": 2},
+    {"word": "sela", "pos": "N", "gold_stem": "sel", "gold_lemma": "selo", "sentence_id": 2},
+    {"word": "reke", "pos": "N", "gold_stem": "rek", "gold_lemma": "reka", "sentence_id": 2},
+
+    {"word": "kuće", "pos": "N", "gold_stem": "kuć", "gold_lemma": "kuća", "sentence_id": 3},
+    {"word": "rastao", "pos": "V", "gold_stem": "rast", "gold_lemma": "rasti", "sentence_id": 3},
+    {"word": "veliki", "pos": "A", "gold_stem": "velik", "gold_lemma": "velik", "sentence_id": 3},
+    {"word": "vrt", "pos": "N", "gold_stem": "vrt", "gold_lemma": "vrt", "sentence_id": 3},
+    {"word": "jabukama", "pos": "N", "gold_stem": "jabuk", "gold_lemma": "jabuka", "sentence_id": 3},
+    {"word": "kruškama", "pos": "N", "gold_stem": "krušk", "gold_lemma": "kruška", "sentence_id": 3},
+
+    {"word": "jutra", "pos": "N", "gold_stem": "jutr", "gold_lemma": "jutro", "sentence_id": 4},
+    {"word": "stariji", "pos": "A", "gold_stem": "star", "gold_lemma": "star", "sentence_id": 4},
+    {"word": "čovek", "pos": "N", "gold_stem": "čovek", "gold_lemma": "čovek", "sentence_id": 4},
+    {"word": "izlazio", "pos": "V", "gold_stem": "izlaz", "gold_lemma": "izlaziti", "sentence_id": 4},
+    {"word": "dvorište", "pos": "N", "gold_stem": "dvorišt", "gold_lemma": "dvorište", "sentence_id": 4},
+    {"word": "zalivao", "pos": "V", "gold_stem": "zaliv", "gold_lemma": "zalivati", "sentence_id": 4},
+    {"word": "cveće", "pos": "N", "gold_stem": "cveć", "gold_lemma": "cveće", "sentence_id": 4},
+
+    {"word": "Njegova", "pos": "P", "gold_stem": "njegov", "gold_lemma": "njegov", "sentence_id": 5},
+    {"word": "žena", "pos": "N", "gold_stem": "žen", "gold_lemma": "žena", "sentence_id": 5},
+    {"word": "pekla", "pos": "V", "gold_stem": "pek", "gold_lemma": "peći", "sentence_id": 5},
+    {"word": "hleb", "pos": "N", "gold_stem": "hleb", "gold_lemma": "hleb", "sentence_id": 5},
+    {"word": "staroj", "pos": "A", "gold_stem": "star", "gold_lemma": "star", "sentence_id": 5},
+    {"word": "peći", "pos": "N", "gold_stem": "peć", "gold_lemma": "peći", "sentence_id": 5},
+
+    {"word": "Deca", "pos": "N", "gold_stem": "dec", "gold_lemma": "dete", "sentence_id": 6},
+    {"word": "igrala", "pos": "V", "gold_stem": "igr", "gold_lemma": "igrati", "sentence_id": 6},
+    {"word": "kuće", "pos": "N", "gold_stem": "kuć", "gold_lemma": "kuća", "sentence_id": 6},
+    {"word": "trčala", "pos": "V", "gold_stem": "trč", "gold_lemma": "trčati", "sentence_id": 6},
+    {"word": "smejala", "pos": "V", "gold_stem": "smej", "gold_lemma": "smejati", "sentence_id": 6},
+
+    {"word": "cela", "pos": "A", "gold_stem": "cel", "gold_lemma": "celo", "sentence_id": 7},
+    {"word": "porodica", "pos": "N", "gold_stem": "porodic", "gold_lemma": "porodica", "sentence_id": 7},
+    {"word": "sedela", "pos": "V", "gold_stem": "sed", "gold_lemma": "sedeti", "sentence_id": 7},
+    {"word": "velikim", "pos": "A", "gold_stem": "velik", "gold_lemma": "velik", "sentence_id": 7},
+    {"word": "stolom", "pos": "N", "gold_stem": "stol", "gold_lemma": "sto", "sentence_id": 7},
+    {"word": "pričala", "pos": "V", "gold_stem": "prič", "gold_lemma": "pričati", "sentence_id": 7},
+    {"word": "danu", "pos": "N", "gold_stem": "dan", "gold_lemma": "dan", "sentence_id": 7}
+  ]
+}

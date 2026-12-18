@@ -1,0 +1,32 @@
+{
+  "source": "https://www.clarin.si/repository/xmlui/bitstream/handle/11356/1063/srWaC1.1.01.xml.gz?sequence=3&isAllowed=y",
+  "language": "sr",
+  "filters": {
+    "min_tokens": 3,
+    "max_tokens": 80,
+    "drop_duplicates": true,
+    "drop_noise": true
+  },
+  "sentences_read": 540071,
+  "sentences_kept": 494222,
+  "sentences_dropped": {
+    "too_short": 37084,
+    "too_long": 3288,
+    "noise": 2650,
+    "duplicate": 2826
+  },
+  "files": {
+    "srwac_100k.txt": {
+      "tokens": 100008,
+      "sha256": "1a02d884dc6aa80f8496b2515126bac954e899589d55397cf7d9ac813710f20f"
+    },
+    "srwac_1m.txt": {
+      "tokens": 1000007,
+      "sha256": "1a39965147aa1a80f7863b5bcef2e4a354e39792531ecc254f8dc9657555d726"
+    },
+    "srwac_10m.txt": {
+      "tokens": 10000028,
+      "sha256": "e4e684632edd85c2a1db291e800838810a877034d9be5cede858f17163ecb8ed"
+    }
+  }
+}

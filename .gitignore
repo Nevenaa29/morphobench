@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+.env
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+
+# generated corpora (recreate with scripts/make_synthetic_corpus.py / prepare_datasets.py)
+data/synthetic_*.txt
+data/srwac_*.txt
+
+# backups of the database and downloaded source corpora (recreate with scripts/fetch_corpora.py)
+*.db.bak
+data/raw/
+
+# models added from the dashboard
+services/plugins/uploaded/
+
+# lokalna podesavanja razvojnog okruzenja
+.claude/
